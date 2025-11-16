@@ -1,0 +1,21 @@
+-------------------------------------------------------------------------------
+Test set: io.cse123hw.SubstitutionTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! -- in io.cse123hw.SubstitutionTest
+io.cse123hw.SubstitutionTest.testSubstitutionInvalidCipher -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Unexpected exception type thrown, expected: <java.lang.IllegalArgumentException> but was: <java.lang.NullPointerException>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:67)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3128)
+	at io.cse123hw.SubstitutionTest.testSubstitutionInvalidCipher(SubstitutionTest.java:29)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+Caused by: java.lang.NullPointerException: Cannot read the array length because "<local3>" is null
+	at io.cse123hw.Substitution.setEncoding(Substitution.java:38)
+	at io.cse123hw.Substitution.<init>(Substitution.java:21)
+	at io.cse123hw.SubstitutionTest.lambda$testSubstitutionInvalidCipher$2(SubstitutionTest.java:30)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
+	... 6 more
+
